@@ -479,6 +479,6 @@ Saiba explicar cada linha que usar: a Prova 3 poderá ter uma questão sobre o s
 
 ## Próximos passos
 
-A Entrega 3 do trabalho (PHP e MySQL) vence em 29/11 (domingo), às 23h59. Não há entrega em atraso: vale o último *commit* enviado até o prazo.
+A Entrega 3 do trabalho (PHP e MySQL) vence em 02/12 (quarta-feira), às 23h59. Não há entrega em atraso: vale o último *commit* enviado até o prazo.
 
 Próxima aula, em 04/12: Prova 3, sobre PHP e MySQL (`mysqli`, CRUD, sessões e login), e encerramento da disciplina.
